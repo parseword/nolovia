@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-11-21 23:41:47
+# Generated at 2026-12-01 22:40:17
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -9257,6 +9257,7 @@ oafishchance.com
 oafishobservation.com
 oagwl3372h.com
 oao-js-tag.onemobile.yahoo.com
+obfuscator.tools
 obi234.ddns.net
 obi333.ddns.net
 obilosgini.ddns.net
