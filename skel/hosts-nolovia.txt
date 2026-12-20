@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-09 23:49:36
+# Generated at 2026-12-20 12:01:08
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -2080,6 +2080,7 @@ bats.video.yahoo.com
 battlebalance.com
 battlehope.com
 battleickhope.com
+bauval.org
 baways.com
 bawdybalance.com
 bawdybeast.com
@@ -2191,6 +2192,7 @@ bespokesandals.com
 bestadbid.com
 bestazon.io
 bestboundary.com
+bestcaradvice.com
 bestcontentfood.top
 bestdahlia.com
 bestdisplayformats.com
@@ -4382,6 +4384,7 @@ detailaccount.info
 detailedglue.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details-resolution-access.com
 details-update-resolutions.com
 detectdinner.com
