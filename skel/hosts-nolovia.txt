@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-20 12:01:08
+# Generated at 2026-12-21 10:00:28
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -957,6 +957,7 @@ alb.reddit.com
 albacross.com
 albalondres.com
 albayan.me
+alchemyjewels.com
 alcmpn.com
 alda1mure.com
 aldersnowflake.com
@@ -4590,6 +4591,7 @@ drabsize.com
 draconiancurve.com
 draftkings.bbgi.com
 dragonflyrock.com
+dragonlace.net
 dragzebra.com
 drainpaste.com
 dramaticcondition.com
