@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-21 10:00:28
+# Generated at 2026-12-23 23:18:58
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -5296,6 +5296,7 @@ ff76khyn6c.com
 fg09t.com
 fg8dgt.com
 fhmty1lty9.com
+fictioncoop.com
 fidelid.com
 fidelity-media.com
 fidgetduh.com
