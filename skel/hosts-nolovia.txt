@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-23 23:18:58
+# Generated at 2026-12-24 22:01:07
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -5567,6 +5567,7 @@ friedone.com
 friend4cdn.com
 friendlycrayon.com
 friendlyfold.com
+friendlylook.com
 friendwool.com
 frightenedpotato.com
 frizzsince.com
@@ -12839,6 +12840,7 @@ summarybilling-srvcs.online
 summaryunrecognizedinfo.com
 summerhamster.com
 summerobject.com
+summerroofer.com
 sumologic.com
 sumtrustng.com
 sundayredz.com
