@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-27 16:26:22
+# Generated at 2026-12-28 14:55:39
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -2098,6 +2098,7 @@ automaticside.com
 automaticturkey.com
 automoc.net
 autotrack.g.ebay.com
+auvyecfsmrpnv.online
 availablerest.com
 avalonalbum.com
 avariciousnobody.pro
@@ -13023,6 +13024,7 @@ s7kkpeo6e2.com
 s811.ketv.com
 s9jp9xogfz.com
 sa.bbc.co.uk
+sa9783eer.com
 saambaa.com
 saber.srvcs.tumblr.com
 sabic.work
@@ -17938,6 +17940,7 @@ xn--yhoo-qzb.com
 xncb6.top
 xovq5nemr.com
 xpanama.net
+xqixfsinpjjpt.site
 xqkzsifxgv.com
 xray-superpixel.com
 xray.mail.ru
