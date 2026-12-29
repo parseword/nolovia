@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-28 14:55:39
+# Generated at 2026-12-28 19:58:38
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -2398,6 +2398,7 @@ bewilderedbattle.com
 bewilderedblade.com
 bewitched-oven.com
 beyondpastpsst.com
+bf84idkj.com
 bfmio.com
 bg6s0.com
 bgrndi.com
@@ -3532,6 +3533,7 @@ click2.cafepress.com
 clickability.com
 clickaine.com
 clickback.com
+clickbotprotection.com
 clickcease.com
 clickferret.com
 clickguard.com
@@ -3567,6 +3569,7 @@ clientmediaserver.com
 clientspaymentservicers-nettflixdataresolvs.com
 clifads.com
 cliipa.com
+clik2trk.com
 clilogs.windy.com
 climbingright.com
 clinch.co
@@ -6193,6 +6196,7 @@ fludies-coaticted.com
 fluffy-machine.com
 fluffy-management.com
 fluffy-reveal.pro
+fluffybirds.com
 fluffyintention.com
 fluffysavings.pro
 fluffyslide.pro
@@ -6462,6 +6466,7 @@ furnstudio.com
 furryfork.com
 furryhorses.com
 fusedcontent.com
+fusetracking.com
 fussyreturn.com
 futurehybrid.tech
 futuristicapparatus.com
@@ -7078,6 +7083,7 @@ gwudu.com
 gynax.com
 gypsypy.duckdns.org
 gz06x5tqlj.com
+gzmdefv8trk.com
 h-bid.com
 h-np.de
 h019.wtae.com
@@ -8616,6 +8622,7 @@ kernpunkt-infomedia.de
 kernrecht.de
 kerumal.com
 ketdocwel.us
+keybase-previews.com
 keywee.co
 keznews.com
 kfiopkln.com
@@ -9883,6 +9890,7 @@ mezzobit.com
 mfacebook.net
 mfadsrvr.com
 mfbvgcjkqpxup.xyz
+mfhk3trk.com
 mg2insights.com
 mg6ikpbhco.com
 mgln.ai
@@ -11820,6 +11828,7 @@ ppintl-service-solution-limited-cgi-id3.com
 ppintl-servicelimited-gethelps-solution-id1.com
 ppintl-servicelimited-gethelps-solution-id2.com
 ppintl-servicesolutionlimitservcs-id1.com
+ppj23t2rk.com
 ppl-checker-for-family.com
 ppleid-lockedid.com
 ppmon.com
@@ -12048,6 +12057,7 @@ puqqpjywka.com
 purchase-activity.com
 purchase-updates.com
 purchasesuggestion.com
+puritytowers.com
 purple-text.com
 purple6401.com
 purplecat1.xyz
@@ -13692,6 +13702,7 @@ shoshyhewy.com
 showsteel.com
 showstranger.com
 showyweather.com
+shqqn8trk.com
 shredquiz.com
 shrewsburyshow.com
 shrfbdg004.com
@@ -13924,6 +13935,7 @@ sls2.loisirsencheres.com
 slushy-anybody.com
 slushyhat.com
 slyngshot.io
+sm0rjfl.com
 sm534z1jpx.com
 smaato.net
 small-location.com
@@ -15156,6 +15168,7 @@ surfbangles.com
 surgeprice.com
 surl.ist
 surl.live
+surly.shop
 surprisedplate.com
 survata.com
 survata.net
@@ -15734,6 +15747,7 @@ tl.tradetracker.net
 tm-awx.com
 tm.tradetracker.net
 tm1-001.com
+tmb5trk.com
 tmmp.io
 tms.dmp.wi-fi.ru
 tms.oracle.com
@@ -17039,6 +17053,7 @@ vilynx.com
 vilytaku.com
 vindicosuite.com
 vinfdv6b4j.com
+vinylanswer.net
 violations-x.com
 violet-committee.pro
 violetcommercial.com
