@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-28 19:58:38
+# Generated at 2026-12-31 10:37:09
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -1482,6 +1482,7 @@ apcdp.apnews.com
 apdcekrulrpjd.online
 ape-tagit.timeinc.net
 apetite.index.hr
+apextheme.com
 apharponloun.com
 api-*.hismarttv.com
 api-adservices.apple.com
@@ -6494,6 +6495,7 @@ g-cloud.win
 g-statistic.com
 g.dallasobserver.com
 g.lazcdn.com
+g.vecteezy.com
 g10102301085.co
 g10300385420.co
 g10498469755.co
@@ -12973,6 +12975,7 @@ rural-report.pro
 ruralrobin.com
 ruralstructure.com
 ruralwriter.pro
+rushkit.net
 rusticprice.com
 rusty-platform.com
 rustyact.pro
@@ -15752,6 +15755,7 @@ tmmp.io
 tms.dmp.wi-fi.ru
 tms.oracle.com
 tmserverside.mango.com
+tnztsarfnkjnh.site
 toadtexture.com
 toasttutor.com
 tocaoonline.com
