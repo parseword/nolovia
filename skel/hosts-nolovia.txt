@@ -6,7 +6,7 @@
 # is routinely updated as new hosts are discovered. Thanks especially to "guga" 
 # (twitter.com/illegalfawn) for publishing phishing domains.
 #
-# Generated at 2026-12-31 10:37:09
+# Generated at 2027-01-01 18:23:09
 0-day.us
 000webhostapp.com
 00zasdf.pw
@@ -7149,6 +7149,7 @@ handsomeyam.com
 handyfield.com
 handyfireman.com
 handyincrease.com
+handymanta.com
 handyonion.com
 hanstrackr.com
 hantimqton.com
@@ -11194,6 +11195,7 @@ panoramicplane.com
 papamug.com
 pappagallu.onefootball.com
 paradefast.com
+paradepets.com
 paradoxfactor.com
 parafarmaciaabascal.com
 parallelbulb.com
